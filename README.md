@@ -1,4 +1,4 @@
-h1 align="center">Hi, I'm Dina 👋</h1>
+<h1 align="center">Hi, I'm Dina 👋</h1>
 
 <p align="center">
   Electronics & electrical engineering student at Université de Caen Normandie<br>
@@ -20,10 +20,14 @@ h1 align="center">Hi, I'm Dina 👋</h1>
 - **Embedded systems:** firmware in C/C++, serial protocols, AVR & Arduino
 - **Signal processing:** biomedical signals (ECG), circuit simulation and analysis
 
+### 🛠️ Tools
+
+LTspice · SolidWorks · AutoCAD · MATLAB · Arduino IDE
+
 ### 🌍 Languages
 
-  Arabic · Kabyle · French · English · German 
+Arabic · Kabyle · French · English · German 
 
 ### 📫 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/dina-l-05518a27a/) dinalarbi2004@gmail.com
+[LinkedIn](https://www.linkedin.com/in/dina-l-05518a27a/)
