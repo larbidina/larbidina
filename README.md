@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dina 👋</h1>
+h1 align="center">Hi, I'm Dina 👋</h1>
 
 <p align="center">
   Electronics & electrical engineering student at Université de Caen Normandie<br>
@@ -22,7 +22,7 @@
 
 ### 🌍 Languages
 
-Arabic · Kabyle · French · English (C1) · German (A1)
+  Arabic · Kabyle · French · English · German 
 
 ### 📫 Let's connect
 
