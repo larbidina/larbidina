@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Dina 👋</h1>
 
-<!--
-**larbidina/larbidina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Electronics & electrical engineering student at Université de Caen Normandie<br>
+  I make hardware and signals talk to each other ⚡
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 What I work on
+
+- **Embedded systems:** firmware in C/C++, serial protocols, AVR & Arduino
+- **Signal processing:** biomedical signals (ECG), circuit simulation and analysis
+
+### 🌍 Languages
+
+Arabic · Kabyle · French · English (C1) · German (A1)
+
+### 📫 Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/dina-l-05518a27a/) dinalarbi2004@gmail.com
